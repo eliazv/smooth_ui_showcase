@@ -1,0 +1,1 @@
+smooth_ui\smooth_ui_showcase deve essere un repo che per la libreria flutter che presenta i vari componenti smooth_ui\smooth_paywall smooth_ui\smooth_infinite_tab_bar smooth_ui\smooth_charts smooth_ui\smooth_bottom_sheet smooth_onboarding . magari fai vedere gif o carica diretamente i componenti in una pagina cosi che possnao interagirci non so fai la cosa migliore

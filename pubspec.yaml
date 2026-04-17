@@ -1,0 +1,28 @@
+name: smooth_ui_showcase
+description: "Interactive showcase app for smooth_ui Flutter component library. Demonstrates smooth_charts, smooth_infinite_tab_bar, smooth_paywall, and smooth_bottom_sheet with live interactive examples."
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  smooth_charts:
+    path: ../smooth_charts
+  smooth_infinite_tab_bar:
+    path: ../smooth_infinite_tab_bar
+  smooth_paywall:
+    path: ../smooth_paywall
+  smooth_bottom_sheet:
+    path: ../smooth_bottom_sheet
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
