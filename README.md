@@ -6,10 +6,38 @@ Explore elegant, production-ready, and highly customizable Flutter components in
 
 ## Features
 
-- **📊 Pie & Line Charts** – Beautiful animated charts with touch interactions and multi-line support
-- **📅 Infinite Tab Bar** – Bidirectional infinite scroll for months, weeks, or any ordered data
-- **💳 Paywall** – Customizable monetization UI with multiple subscription plans
-- **📄 Bottom Sheet** – Smooth animated bottom sheets with custom content
+### 📊 Pie & Line Charts
+Beautiful animated charts with touch interactions and multi-line support.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_charts/master/assets/readme/pie.gif" width="32%" alt="Pie Chart" />
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_charts/master/assets/readme/line.gif" width="32%" alt="Line Chart" />
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_charts/master/assets/readme/multi-line.gif" width="32%" alt="Multi-line Chart" />
+</p>
+
+### 📅 Infinite Tab Bar
+Bidirectional infinite scroll for months, weeks, or any ordered data.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_infinite_tab_bar/master/assets/readme/all.gif" width="48%" alt="Infinite Tab Bar" />
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_infinite_tab_bar/master/assets/readme/month.gif" width="48%" alt="Month Selector" />
+</p>
+
+### 💳 Paywall
+Customizable monetization UI with multiple subscription plans.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_paywall/master/assets/readme/white.gif" width="48%" alt="Paywall White" />
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_paywall/master/assets/readme/black.gif" width="48%" alt="Paywall Black" />
+</p>
+
+### 📄 Bottom Sheet
+Smooth animated bottom sheets with custom content.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_bottom_sheet/master/assets/readme/sheet-base.gif" width="48%" alt="Bottom Sheet Base" />
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_bottom_sheet/master/assets/readme/long-fade.gif" width="48%" alt="Bottom Sheet Long Content" />
+</p>
 
 ## Getting Started
 
