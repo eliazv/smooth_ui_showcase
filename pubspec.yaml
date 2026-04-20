@@ -18,6 +18,8 @@ dependencies:
     path: ../smooth_paywall
   smooth_bottom_sheet:
     path: ../smooth_bottom_sheet
+  smooth_onboarding:
+    path: ../smooth_onboarding
 
 dev_dependencies:
   flutter_test:

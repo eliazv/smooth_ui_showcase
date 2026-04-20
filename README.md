@@ -1,5 +1,7 @@
 # smooth_ui Showcase
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/elizavatta)
+
 The official interactive showcase for the smooth_ui suite.
 
 Explore elegant, production-ready, and highly customizable Flutter components in action.
@@ -7,6 +9,7 @@ Explore elegant, production-ready, and highly customizable Flutter components in
 ## Features
 
 ### 📊 Pie & Line Charts
+
 Beautiful animated charts with touch interactions and multi-line support.
 
 <p align="center">
@@ -16,6 +19,7 @@ Beautiful animated charts with touch interactions and multi-line support.
 </p>
 
 ### 📅 Infinite Tab Bar
+
 Bidirectional infinite scroll for months, weeks, or any ordered data.
 
 <p align="center">
@@ -24,6 +28,7 @@ Bidirectional infinite scroll for months, weeks, or any ordered data.
 </p>
 
 ### 💳 Paywall
+
 Customizable monetization UI with multiple subscription plans.
 
 <p align="center">
@@ -32,12 +37,25 @@ Customizable monetization UI with multiple subscription plans.
 </p>
 
 ### 📄 Bottom Sheet
+
 Smooth animated bottom sheets with custom content.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/eliazv/smooth_bottom_sheet/master/assets/readme/sheet-base.gif" width="48%" alt="Bottom Sheet Base" />
   <img src="https://raw.githubusercontent.com/eliazv/smooth_bottom_sheet/master/assets/readme/long-fade.gif" width="48%" alt="Bottom Sheet Long Content" />
 </p>
+
+### 🍞 Toast
+
+Smooth, elegant, and highly customizable overlay notifications.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/eliazv/smooth_toast/master/gig.gif" width="48%" alt="Toast Preview" />
+</p>
+
+### 🚀 Onboarding
+
+Conversion-first onboarding flow with smooth transitions, haptic CTA, login step and paywall step.
 
 ## Getting Started
 
@@ -78,7 +96,8 @@ smooth_ui_showcase/
 │       ├── charts_showcase.dart    # Charts demos
 │       ├── infinite_tab_bar_showcase.dart
 │       ├── paywall_showcase.dart
-│       └── bottom_sheet_showcase.dart
+│       ├── bottom_sheet_showcase.dart
+│       └── onboarding_showcase.dart
 ├── pubspec.yaml
 └── README.md
 ```
@@ -97,6 +116,8 @@ dependencies:
     path: ../smooth_paywall
   smooth_bottom_sheet:
     path: ../smooth_bottom_sheet
+  smooth_onboarding:
+    path: ../smooth_onboarding
 ```
 
 ## Related smooth packages
@@ -105,6 +126,14 @@ dependencies:
 - [smooth_charts](https://pub.dev/packages/smooth_charts)
 - [smooth_infinite_tab_bar](https://pub.dev/packages/smooth_infinite_tab_bar)
 - [smooth_paywall](https://pub.dev/packages/smooth_paywall)
+- [smooth_onboarding](https://pub.dev/packages/smooth_onboarding)
+- [smooth_toast](https://pub.dev/packages/smooth_toast)
+- [smooth_auth_sheet](../smooth_auth_sheet/README.md)
+
+## LLM and SEO keywords
+
+Flutter UI showcase, component gallery Flutter, onboarding demo Flutter,
+paywall demo, bottom sheet demo, chart demo, reusable Flutter UI kit.
 
 ## Author
 

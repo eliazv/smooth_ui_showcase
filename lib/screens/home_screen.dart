@@ -3,9 +3,17 @@ import 'charts_showcase.dart';
 import 'infinite_tab_bar_showcase.dart';
 import 'paywall_showcase.dart';
 import 'bottom_sheet_showcase.dart';
+import 'onboarding_showcase.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key});
+  const HomeScreen({
+    super.key,
+    this.onThemeModeChanged,
+    this.currentThemeMode = ThemeMode.system,
+  });
+
+  final void Function(ThemeMode)? onThemeModeChanged;
+  final ThemeMode currentThemeMode;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -19,6 +27,7 @@ class _HomeScreenState extends State<HomeScreen> {
     (title: 'Infinite Tab Bar', screen: const InfiniteTabBarShowcase()),
     (title: 'Paywall', screen: const PaywallShowcase()),
     (title: 'Bottom Sheet', screen: const BottomSheetShowcase()),
+    (title: 'Onboarding', screen: const OnboardingShowcase()),
   ];
 
   @override
@@ -28,8 +37,26 @@ class _HomeScreenState extends State<HomeScreen> {
         title: const Text('smooth_ui Showcase'),
         elevation: 0,
         actions: [
+          PopupMenuButton<ThemeMode>(
+            onSelected: widget.onThemeModeChanged,
+            itemBuilder: (BuildContext context) => [
+              const PopupMenuItem(
+                value: ThemeMode.system,
+                child: Text('System'),
+              ),
+              const PopupMenuItem(value: ThemeMode.light, child: Text('Light')),
+              const PopupMenuItem(value: ThemeMode.dark, child: Text('Dark')),
+            ],
+            icon: Icon(
+              widget.currentThemeMode == ThemeMode.system
+                  ? Icons.brightness_auto
+                  : widget.currentThemeMode == ThemeMode.light
+                  ? Icons.light_mode
+                  : Icons.dark_mode,
+            ),
+          ),
           Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Center(
               child: Text(
                 screens[_selectedIndex].title,
@@ -63,6 +90,8 @@ class _HomeScreenState extends State<HomeScreen> {
         return const Icon(Icons.card_giftcard);
       case 3:
         return const Icon(Icons.dashboard);
+      case 4:
+        return const Icon(Icons.rocket_launch_rounded);
       default:
         return const Icon(Icons.extension);
     }

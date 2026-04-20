@@ -3,8 +3,19 @@ import 'screens/home_screen.dart';
 
 void main() => runApp(const SmoothUIShowcaseApp());
 
-class SmoothUIShowcaseApp extends StatelessWidget {
+class SmoothUIShowcaseApp extends StatefulWidget {
   const SmoothUIShowcaseApp({super.key});
+
+  @override
+  State<SmoothUIShowcaseApp> createState() => _SmoothUIShowcaseAppState();
+}
+
+class _SmoothUIShowcaseAppState extends State<SmoothUIShowcaseApp> {
+  ThemeMode _themeMode = ThemeMode.system;
+
+  void _setThemeMode(ThemeMode mode) {
+    setState(() => _themeMode = mode);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +32,11 @@ class SmoothUIShowcaseApp extends StatelessWidget {
           brightness: Brightness.dark,
         ),
       ),
-      home: const HomeScreen(),
+      themeMode: _themeMode,
+      home: HomeScreen(
+        onThemeModeChanged: _setThemeMode,
+        currentThemeMode: _themeMode,
+      ),
       debugShowCheckedModeBanner: false,
     );
   }
